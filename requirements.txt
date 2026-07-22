@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+spectral
+importlib
+PyQt5
+PyQt5_sip
+pyqtgraph
